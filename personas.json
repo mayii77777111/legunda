@@ -1,0 +1,38 @@
+{
+    "personas":"Mi familia",
+    "Lista":
+    [
+        {
+            "Nombre":"agustin",
+            "numerof":17,
+            "trabajo":true,
+            "Nacimiento":"5-5-2008"
+        },
+        {
+            "Nombre":"santino",
+            "numerof":14,
+            "trabajo":false,
+            "Nacimiento":"21-10-2012"
+        },
+        {
+            "Nombre":"suertudo",
+            "numerof":4,
+            "trabajo":false,
+            "Nacimiento":"5-5-2008"
+        },
+
+        {
+            "Nombre":"tyson",
+            "numerof":5,
+            "trabajo":false,
+            "Nacimiento":"2017-04-15"
+        },
+
+        {
+            "Nombre":"india",
+            "numerof":9,
+            "trabajo":false,
+            "Nacimiento":"2019-04-22"
+        }
+    ]
+}
